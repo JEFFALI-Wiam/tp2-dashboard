@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="page">
+  <header class="entete">
+    <h1 class="entete__titre">Suivi des étudiants</h1>
+    <a class="bouton" href="login.html">Déconnexion</a>
+  </header>
+
+  <nav class="menu" aria-label="Navigation principale">
+    <ul class="menu__liste">
+      <li><a class="menu__lien" href="#stats">Statistiques</a></li>
+      <li><a class="menu__lien" href="#graphiques">Graphiques</a></li>
+      <li><a class="menu__lien" href="#inscriptions">Inscriptions</a></li>
+    </ul>
+  </nav>
+
+  <main class="contenu">
+    <section class="cartes" id="stats" aria-label="Statistiques">
+      <article class="carte">
+        <h2 class="carte__titre">Étudiants</h2>
+        <p class="carte__valeur">124</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">Présence</h2>
+        <p class="carte__valeur">92 %</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">Moyenne</h2>
+        <p class="carte__valeur">13,4</p>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">TP rendus</h2>
+        <p class="carte__valeur">87 %</p>
+      </article>
+    </section>
+
+    <section class="graphiques" id="graphiques" aria-label="Graphiques">
+      <article class="carte">
+        <h2 class="carte__titre">Inscriptions par mois</h2>
+        <div class="graphique"><canvas id="graph-inscriptions"></canvas></div>
+      </article>
+      <article class="carte">
+        <h2 class="carte__titre">Répartition par filière</h2>
+        <div class="graphique"><canvas id="graph-filieres"></canvas></div>
+      </article>
+    </section>
+
+    <section class="carte" id="inscriptions">
+      <div class="tableau">
+        <table>
+          <caption>Les 5 dernières inscriptions</caption>
+          <thead>
+            <tr>
+              <th scope="col">Nom</th>
+              <th scope="col">Filière</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>JEFFALI Wiam</td><td>Développement des médias numériques</td><td>03/12/2026</td></tr>
+            <tr><td>KADIM Amina </td><td>Robotique et objet connectés </td><td>02/12/2026</td></tr>
+            <tr><td>DERAOUI Hiba </td><td>Finance ,comptabilité et fiscalité</td><td>30/11/2026</td></tr>
+            <tr><td>AYADI Yassine</td><td>génie informatique embarqué</td><td>28/11/2026</td></tr>
+            <tr><td>KIRAT Khawla</td><td>Web design et marketing digital</td><td>27/11/2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
