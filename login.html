@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tp2-Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="" href="">
+</head>
+<body>
+    <h1>mon login</h1>
+    <form id="connexion" novalidate>
+        <label class="form__label" for="email">
+                    Adresse e-mail
+                </label>
+                <input class="form__input" id="email"
+                    name="email" type="email"
+                    placeholder="nom@exemple.com" required>
+                <small class="form__error" id="err-email"></small>
+            </div>
+            <div class="form__group">
+                <label class="form__label" for="password">
+                    Mot de passe
+                </label>
+                <input class="form__input" id="password"
+                    name="password" type="password"
+                    placeholder="Votre mot de passe" required>
+                <small class="form__error" id="err-password"></small>
+            </div>
+
+            <button class="button button--primary button--full"
+                type="submit">
+                Se connecter 
+            </button>
+        </form>
+</body>
