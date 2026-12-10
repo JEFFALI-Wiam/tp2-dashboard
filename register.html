@@ -1,21 +1,43 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tp2-Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="" href="">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
 </head>
-<body>
-    <h1>L'inscription</h1>
+<body class="auth">
+  <main class="auth__boite">
+    <h1>Inscription</h1>
     <form id="inscription" novalidate>
-        <label class="form__label" for="email">
-                    Adresse e-mail
-                </label>
-                <input class="form__input" id="email"
-                    name="email" type="email"
-                    placeholder="nom@exemple.com" required>
-                <small class="form__error" id="err-email"></small>
-            </div>
+      <div class="champ">
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name" required>
+        <small class="erreur" id="err-nom"></small>
+      </div>
+
+      <div class="champ">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <small class="erreur" id="err-email"></small>
+      </div>
+
+      <div class="champ">
+        <label for="mdp">Mot de passe</label>
+        <input id="mdp" name="mdp" type="password" autocomplete="new-password" minlength="8" required>
+        <small class="erreur" id="err-mdp"></small>
+      </div>
+
+      <div class="champ">
+        <label for="confirmation">Confirmation du mot de passe</label>
+        <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" required>
+        <small class="erreur" id="err-confirmation"></small>
+      </div>
+
+      <button class="bouton" type="submit">S'inscrire</button>
+    </form>
+    <p class="auth__lien">Déjà un compte ? <a href="login.html">Se connecter</a></p>
+  </main>
 </body>
+</html>
